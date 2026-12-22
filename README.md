@@ -1,34 +1,26 @@
-# Hi there, I'm Sushmitha 👋
+## Hi, I'm Sushmitha 👋
 
-### 🎯 Aspiring AI/ML Engineer · 🎓 MS in Computer Science & Engineering @ University of Toledo
+**ML Engineer & Software Engineer** · M.S. Computer Science (AI), University of Toledo · graduating **May 2027**
 
-I'm on a focused journey from foundations to building real machine learning systems — and this profile documents it, one commit at a time. Graduating April 2027 and building toward an AI/ML engineering role.
+I build machine learning systems and test whether they actually work. I have 4 years of experience as a Software Engineer (Java, Spring Boot, REST APIs), and my graduate research is on **privacy attacks on large language models**.
 
----
+### 🔬 Research
+**LLM Privacy & Security** with Dr. Ahmad Javaid: a survey of inference attacks and privacy-preserving defenses for LLMs, and membership inference attacks on open-source LLMs. Continuing as my M.S. thesis.
 
-#### 🌱 Currently learning
-- 🐍 Python for data science — NumPy, Pandas
-- 📊 Data analysis & visualization — Matplotlib, Seaborn
-- 🤖 Machine learning fundamentals — scikit-learn
+### 🚀 Projects
 
-#### 🎯 2026 goals
-- Build a portfolio of end-to-end ML projects
-- Earn the Kaggle and Andrew Ng ML certifications
-- Commit code every single day
+| Project | What I found |
+|---|---|
+| [**Fake News Detection: Leakage Audit**](https://github.com/sushmithadevisaripalli-hash/fake-news-leakage) | A benchmark's 99% accuracy came from source leakage: a one-word "Reuters" rule scored 99.3%. Fine-tuned DistilBERT fell from 99.8% to 61.9% on unseen data. |
+| [**Adversarial Robustness Evaluation**](https://github.com/sushmithadevisaripalli-hash/adversarial-robustness-eval) | FGSM, PGD and AutoAttack on a CIFAR-10 ResNet-20. My BPDA adaptive attack showed a JPEG defense drops from 49.4% to 1.5%. |
+| [**Building Energy Prediction (ANFIS)**](https://github.com/sushmithadevisaripalli-hash/building-energy-anfis) | Fuzzy logic model with test RMSE 0.71 kW, 75% lower than linear regression, shipped as a MATLAB GUI. |
 
-#### 🛠️ Tech stack
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+### 🛠️ Tech
+**ML / AI:** Python, PyTorch, Hugging Face Transformers, scikit-learn, TensorFlow, NumPy, Pandas
+**Software:** Java, Spring Boot, REST APIs, SQL, Django, Git
+**Cloud & Tools:** AWS, Docker, Jenkins, Linux, MATLAB
 
-#### 📫 Reach me
-- LinkedIn: [https://www.linkedin.com/in/sushmitha-devi-saripalli-42b903383/]
-- Email: sushmithadevisaripalli@gmail.com
+### 📫 Contact
+[LinkedIn](https://www.linkedin.com/in/sushmitha-saripalli/) · sushmithadevisaripalli@gmail.com
 
----
-
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=sushmithadevisaripalli-hash&show_icons=true&hide_border=true)
-![Streak](https://streak-stats.demolab.com?user=sushmithadevisaripalli-hash&hide_border=true)
+*Open to full-time ML Engineer, AI Engineer and Software Engineer roles from May 2027.*
